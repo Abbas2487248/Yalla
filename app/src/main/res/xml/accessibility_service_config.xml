@@ -4,5 +4,4 @@
     android:notificationTimeout="250"
     android:canRetrieveWindowContent="true"
     android:canPerformGestures="true"
-    android:canTakeScreenshot="true"
-    android:description="Detects the yellow Play Again button visually and taps it once." />
+    android:canTakeScreenshot="true" />
