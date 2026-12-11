@@ -1,1 +1,8 @@
-<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android" android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged|typeViewScrolled" android:accessibilityFeedbackType="feedbackGeneric" android:notificationTimeout="250" android:canRetrieveWindowContent="true" android:description="Detects the Yalla Ludo Play Again button and taps it once when it appears." />
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:notificationTimeout="250"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canTakeScreenshot="true"
+    android:description="Detects the yellow Play Again button visually and taps it once." />
